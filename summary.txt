@@ -1,0 +1,6 @@
+Security Log Summary
+Total login attempts: 1000
+Successful logins: 478
+Failed logins: 522
+Internal IPs: 3
+External IPs: 997
